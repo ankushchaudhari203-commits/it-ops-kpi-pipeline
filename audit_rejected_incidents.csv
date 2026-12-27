@@ -1,0 +1,3 @@
+incident_id,priority,state,opened_at,resolved_at,assignment_group,rejection_reason
+INC999001,P3,Closed,2026-09-10 10:00:00,2026-09-09 08:00:00,Desktop Support,resolved_before_opened
+INC999003,P9,Closed,2026-07-28 05:00:00,2026-07-28 13:31:12,Service Desk,invalid_priority

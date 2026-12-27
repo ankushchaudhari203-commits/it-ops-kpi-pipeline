@@ -1,0 +1,11 @@
+﻿version: 2
+models:
+  - name: mart_sla_performance
+    columns:
+      - name: incident_id
+        data_tests: [unique, not_null]
+      - name: priority
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['P1', 'P2', 'P3', 'P4']

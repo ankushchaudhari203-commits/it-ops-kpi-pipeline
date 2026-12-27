@@ -1,0 +1,130 @@
+[0m12:17:10.137445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275AB29D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275C0220B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275C022500>]}
+
+
+============================== 12:17:10.144435 | 729bbdce-2e2f-4652-9f28-ee003a8078ec ==============================
+[0m12:17:10.144435 [info ] [MainThread]: Running with dbt=1.12.8
+[0m12:17:10.146436 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ankus\\.dbt', 'invocation_command': 'dbt init it_ops_dbt', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m12:17:10.177707 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\ankus\.dbt
+[0m12:17:10.181706 [debug] [MainThread]: Starter project path: C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\venv\lib\site-packages\dbt\include\starter_project
+[0m12:17:10.276205 [info ] [MainThread]: Setting up your profile.
+[0m12:17:31.418292 [info ] [MainThread]: Profile it_ops_dbt written to C:\Users\ankus\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m12:17:31.429346 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m12:17:31.431782 [info ] [MainThread]: dbt version: 1.12.8
+[0m12:17:31.436885 [info ] [MainThread]: python version: 3.10.5
+[0m12:17:31.442661 [info ] [MainThread]: python path: C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\venv\Scripts\python.exe
+[0m12:17:31.444013 [info ] [MainThread]: os info: Windows-10-10.0.26300-SP0
+[0m12:17:31.646090 [info ] [MainThread]: Using profiles dir at C:\Users\ankus\.dbt
+[0m12:17:31.647090 [info ] [MainThread]: Using profiles.yml file at C:\Users\ankus\.dbt\profiles.yml
+[0m12:17:31.648493 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\it_ops_dbt\dbt_project.yml
+[0m12:17:31.654629 [info ] [MainThread]: adapter type: duckdb
+[0m12:17:31.657634 [info ] [MainThread]: adapter version: 1.11.1
+[0m12:17:31.825870 [info ] [MainThread]: Configuration:
+[0m12:17:31.826867 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:17:31.827865 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:17:31.829018 [info ] [MainThread]: Required dependencies:
+[0m12:17:31.829018 [debug] [MainThread]: Executing "git --help"
+[0m12:17:31.899959 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:17:31.900967 [debug] [MainThread]: STDERR: "b''"
+[0m12:17:31.902380 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:17:31.903815 [info ] [MainThread]: Connection:
+[0m12:17:31.906030 [info ] [MainThread]:   database: dev
+[0m12:17:31.907351 [info ] [MainThread]:   schema: main
+[0m12:17:31.907351 [info ] [MainThread]:   path: dev.duckdb
+[0m12:17:31.908568 [info ] [MainThread]:   config_options: None
+[0m12:17:31.909707 [info ] [MainThread]:   extensions: None
+[0m12:17:31.909707 [info ] [MainThread]:   settings: {}
+[0m12:17:31.910970 [info ] [MainThread]:   external_root: .
+[0m12:17:31.911993 [info ] [MainThread]:   use_credential_provider: None
+[0m12:17:31.912995 [info ] [MainThread]:   attach: None
+[0m12:17:31.912995 [info ] [MainThread]:   filesystems: None
+[0m12:17:31.914387 [info ] [MainThread]:   remote: None
+[0m12:17:31.915393 [info ] [MainThread]:   plugins: None
+[0m12:17:31.915393 [info ] [MainThread]:   disable_transactions: False
+[0m12:17:31.917394 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m12:17:32.542923 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m12:17:37.365553 [debug] [MainThread]: Using duckdb connection "debug"
+[0m12:17:37.366554 [debug] [MainThread]: On debug: select 1 as id
+[0m12:17:37.367554 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:17:37.405911 [debug] [MainThread]: SQL status: OK in 0.038 seconds
+[0m12:17:37.412920 [debug] [MainThread]: On debug: Close
+[0m12:17:37.414365 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:17:37.415375 [info ] [MainThread]: [32mAll checks passed![0m
+[0m12:17:37.416374 [info ] [MainThread]: Your new dbt project "it_ops_dbt" was created!
+Initialized new project in C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\it_ops_dbt\it_ops_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:17:37.418891 [debug] [MainThread]: Command `dbt init` succeeded at 12:17:37.418891 after 27.42 seconds
+[0m12:17:37.419890 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:17:37.425066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275AB29D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275BFB3880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002275ACF4430>]}
+[0m12:17:37.426067 [debug] [MainThread]: Flushing usage events
+[0m12:17:37.698147 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:18:26.200779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D50B9E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D68E3370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D7513C70>]}
+
+
+============================== 12:18:26.206878 | 61f0dbea-b589-4836-9c6c-587a5cf60dc7 ==============================
+[0m12:18:26.206878 [info ] [MainThread]: Running with dbt=1.12.8
+[0m12:18:26.207875 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ankus\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m12:18:26.236948 [info ] [MainThread]: dbt version: 1.12.8
+[0m12:18:26.237849 [info ] [MainThread]: python version: 3.10.5
+[0m12:18:26.238851 [info ] [MainThread]: python path: C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\venv\Scripts\python.exe
+[0m12:18:26.239851 [info ] [MainThread]: os info: Windows-10-10.0.26300-SP0
+[0m12:18:26.390138 [info ] [MainThread]: Using profiles dir at C:\Users\ankus\.dbt
+[0m12:18:26.391137 [info ] [MainThread]: Using profiles.yml file at C:\Users\ankus\.dbt\profiles.yml
+[0m12:18:26.392482 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\dbt_project.yml
+[0m12:18:26.395493 [info ] [MainThread]: adapter type: duckdb
+[0m12:18:26.396493 [info ] [MainThread]: adapter version: 1.11.1
+[0m12:18:26.397491 [info ] [MainThread]: Configuration:
+[0m12:18:26.397491 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:18:26.397491 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:18:26.398995 [info ] [MainThread]: Required dependencies:
+[0m12:18:26.400003 [debug] [MainThread]: Executing "git --help"
+[0m12:18:26.439776 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:18:26.440785 [debug] [MainThread]: STDERR: "b''"
+[0m12:18:26.441783 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:18:26.442784 [info ] [MainThread]: Connection:
+[0m12:18:26.443783 [info ] [MainThread]:   database: it_ops
+[0m12:18:26.444785 [info ] [MainThread]:   schema: main
+[0m12:18:26.445783 [info ] [MainThread]:   path: C:/Users/ankus/OneDrive/Desktop/ops-kpi-pipeline/it_ops.duckdb
+[0m12:18:26.445783 [info ] [MainThread]:   config_options: None
+[0m12:18:26.446782 [info ] [MainThread]:   extensions: None
+[0m12:18:26.447782 [info ] [MainThread]:   settings: {}
+[0m12:18:26.447782 [info ] [MainThread]:   external_root: .
+[0m12:18:26.448782 [info ] [MainThread]:   use_credential_provider: None
+[0m12:18:26.448782 [info ] [MainThread]:   attach: None
+[0m12:18:26.449785 [info ] [MainThread]:   filesystems: None
+[0m12:18:26.450856 [info ] [MainThread]:   remote: None
+[0m12:18:26.450856 [info ] [MainThread]:   plugins: None
+[0m12:18:26.451865 [info ] [MainThread]:   disable_transactions: False
+[0m12:18:26.452862 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m12:18:26.715543 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m12:18:26.836991 [debug] [MainThread]: Using duckdb connection "debug"
+[0m12:18:26.837991 [debug] [MainThread]: On debug: select 1 as id
+[0m12:18:26.838990 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:18:26.865229 [debug] [MainThread]: SQL status: OK in 0.026 seconds
+[0m12:18:26.868752 [debug] [MainThread]: On debug: Close
+[0m12:18:26.868752 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m12:18:26.869855 [info ] [MainThread]: [31m1 check failed:[0m
+[0m12:18:26.870761 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\ankus\OneDrive\Desktop\ops-kpi-pipeline\dbt_project.yml> not found
+
+[0m12:18:26.872191 [debug] [MainThread]: Command `dbt debug` failed at 12:18:26.872191 after 0.80 seconds
+[0m12:18:26.872191 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:18:26.873214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D50B9E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D8C9BCA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000182D8C9B5B0>]}
+[0m12:18:26.873214 [debug] [MainThread]: Flushing usage events
+[0m12:18:27.113608 [debug] [MainThread]: An error was encountered while trying to flush usage events
